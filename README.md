@@ -26,9 +26,9 @@ Create a `.env` file in the project root:
 GROQ_API_KEY=your_groq_api_key
 
 # Enable optional LangSmith tracing
-LANGCHAIN_TRACING_V2=true
-LANGCHAIN_API_KEY=your_langsmith_api_key
-LANGCHAIN_PROJECT=LangSmith-LLM-Workflows
+LANGSMITH_TRACING_V2=true
+LANGSMITH_API_KEY=your_langsmith_api_key
+LANGSMITH_PROJECT=LangSmith-LLM-Workflows
 
 # Required only for 4_agent.py
 WEATHERSTACK_API_KEY=your_weatherstack_api_key
